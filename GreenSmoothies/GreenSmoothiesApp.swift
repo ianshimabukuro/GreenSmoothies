@@ -25,7 +25,7 @@ struct GreenSmoothiesApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SwiftUIView()
         }
         .modelContainer(sharedModelContainer)
     }
